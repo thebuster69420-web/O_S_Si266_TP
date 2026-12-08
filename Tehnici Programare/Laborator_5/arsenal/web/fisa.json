@@ -1,0 +1,47 @@
+{
+  "tinta": "http://127.0.0.1:5000/",
+  "cod": 200,
+  "server": "Werkzeug/3.1.9 Python/3.13.18, Apache/2.2.8 (Ubuntu) DAV/2",
+  "x_powered_by": "PHP/5.2.4-2ubuntu5.10",
+  "disallow": [
+    "/dvwa/",
+    "/config/",
+    "/backup/"
+  ],
+  "directoare": [
+    {
+      "cale": "test",
+      "cod": 200
+    },
+    {
+      "cale": "uploads",
+      "cod": 200
+    },
+    {
+      "cale": "config",
+      "cod": 403
+    },
+    {
+      "cale": "backup",
+      "cod": 403
+    },
+    {
+      "cale": "phpmyadmin",
+      "cod": 200
+    },
+    {
+      "cale": "dvwa",
+      "cod": 200
+    },
+    {
+      "cale": "mutillidae",
+      "cod": 200
+    }
+  ],
+  "linkuri": [
+    "/dvwa/",
+    "/mutillidae/",
+    "/phpMyAdmin/",
+    "/twiki/"
+  ]
+}
